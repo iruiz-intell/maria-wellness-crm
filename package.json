@@ -1,0 +1,19 @@
+{
+  "name": "maria-crm",
+  "version": "1.0.0",
+  "description": "Lightweight lead-intake CRM for Maria Wellness Counseling — connected to the maria-wellness-redesign website contact form.",
+  "private": true,
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "express-session": "^1.18.0"
+  }
+}
